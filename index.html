@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>ROCK - PAPER - SCISSORS</h1>
+
+    <div class="choices">
+        <button onclick="playGame('rock')">✊</button>
+        <button onclick="playGame('paper')">✋</button>
+        <button onclick="playGame('scissors')">✌</button>
+    </div>
+
+    <div id="playerDisplay">PLAYER: </div>
+    <div id="computerDisplay">COMPUTER: </div>
+    <div id="resultDisplay">Choose an option!</div>
+
+    <div class="scoreBox">
+        <p>PLAYER SCORE: <span id="playerScore">0</span></p>
+        <p>COMPUTER SCORE: <span id="computerScore">0</span></p>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

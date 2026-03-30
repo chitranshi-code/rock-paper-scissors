@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: bisque;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: deeppink;
+    font-size: 3rem;
+}
+
+.choices {
+    margin: 30px 0;
+}
+
+button {
+    font-size: 5rem;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 50%;
+    border: none;
+    background-color: pink;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: deeppink;
+    color: white;
+}
+
+#playerDisplay,
+#computerDisplay {
+    font-size: 1.5rem;
+    margin: 10px;
+}
+
+#resultDisplay {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 20px;
+    color: deeppink;
+}
+
+.scoreBox {
+    margin-top: 20px;
+    font-size: 1.3rem;
+}
+
+#playerScore {
+    color: green;
+}
+
+#computerScore {
+    color: red;
+}
